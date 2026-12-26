@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/40bd9db1a539/work/submission/eda/etl.py", line 32, in <module>
+    raise RuntimeError("Set DATA_DIR to raw Kaggle CSV directory")
+RuntimeError: Set DATA_DIR to raw Kaggle CSV directory

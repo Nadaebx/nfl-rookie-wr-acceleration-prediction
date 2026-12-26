@@ -1,0 +1,38 @@
+Completed 20/100 folds
+Completed 40/100 folds
+Completed 60/100 folds
+Completed 80/100 folds
+Completed 100/100 folds
+       feature_set   method      MAE     RMSE        R2  player_mean_mae  high_play_MAE  MAE_delta_vs_A    ci_low  ci_high  chosen_alpha
+          baseline baseline 0.149055 0.193810 -0.108490         0.149110       0.150332        0.000000  0.000000 0.000000           NaN
+ridge_conventional        A 0.154033 0.197651 -0.166572         0.154076       0.154035        0.000000  0.000000 0.000000        1000.0
+ridge_conventional        B 0.153997 0.196782 -0.154786         0.154034       0.157839       -0.000043 -0.004146 0.003942        1000.0
+ridge_conventional        C 0.153430 0.197258 -0.161704         0.153476       0.153947       -0.000600 -0.002024 0.000822        1000.0
+ridge_conventional        D 0.153835 0.197405 -0.164741         0.153878       0.154738       -0.000198 -0.001663 0.001274        1000.0
+    ridge_tracking        A 0.153257 0.197511 -0.160020         0.153311       0.152318        0.000000  0.000000 0.000000        1000.0
+    ridge_tracking        B 0.153389 0.197130 -0.159025         0.153445       0.156573        0.000134 -0.003992 0.004356        1000.0
+    ridge_tracking        C 0.153148 0.197392 -0.164299         0.153206       0.152907       -0.000105 -0.001799 0.001550         550.0
+    ridge_tracking        D 0.153072 0.197211 -0.161552         0.153139       0.152745       -0.000173 -0.002187 0.001896        1000.0
+{
+  "outer_folds": 100,
+  "tau_floor_outer_folds": 0,
+  "tau_floor_full": false,
+  "high_play_threshold": 190.5,
+  "winners": {},
+  "bootstrap_replicates": 5000,
+  "mae_delta_basis": "paired per-player MAE averaged over repeats",
+  "inner_centering": "Each inner training fold computes class means and variance parameters; Phase 1 used outer means for inner tuning."
+}
+Out[0]: 
+          feature_set    method       MAE  ...    ci_low   ci_high  chosen_alpha
+0            baseline  baseline  0.149055  ...  0.000000  0.000000           NaN
+1  ridge_conventional         A  0.154033  ...  0.000000  0.000000        1000.0
+2  ridge_conventional         B  0.153997  ... -0.004146  0.003942        1000.0
+3  ridge_conventional         C  0.153430  ... -0.002024  0.000822        1000.0
+4  ridge_conventional         D  0.153835  ... -0.001663  0.001274        1000.0
+5      ridge_tracking         A  0.153257  ...  0.000000  0.000000        1000.0
+6      ridge_tracking         B  0.153389  ... -0.003992  0.004356        1000.0
+7      ridge_tracking         C  0.153148  ... -0.001799  0.001550         550.0
+8      ridge_tracking         D  0.153072  ... -0.002187  0.001896        1000.0
+
+[9 rows x 11 columns]

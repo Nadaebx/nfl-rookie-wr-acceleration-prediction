@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/40bd9db1a539/work/submission/eda/nfl_bdb2027_eda.py", line 79, in <module>
+    raise RuntimeError("Set DATA_DIR to raw Kaggle CSV directory (required for EDA)")
+RuntimeError: Set DATA_DIR to raw Kaggle CSV directory (required for EDA)

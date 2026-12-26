@@ -1,0 +1,146 @@
+{
+  "note": "OOF predictions are averages of 20 repeated 5-fold CV predictions made while that player was in the test fold (never in-sample). Targets are adjusted (player mean - training rookie class mean). The API adds the 2025 class mean back so the app shows yd/s^2.",
+  "add_back_class": 2025,
+  "class_means": {
+    "2023": 4.924201488494873,
+    "2024": 4.159891128540039,
+    "2025": 4.188488483428955
+  },
+  "class_stds": {
+    "2023": 0.25428223609924316,
+    "2024": 0.12196953594684601,
+    "2025": 0.15839415788650513
+  },
+  "samples": [
+    {
+      "nfl_id": 56062,
+      "display_name": "Elijah Higgins",
+      "draft_year": 2023,
+      "n_plays": 81,
+      "actual_outcome_unadjusted": 4.284320831298828,
+      "actual_outcome_adjusted": -0.6398806571960449,
+      "class_mean": 4.924201488494873,
+      "model_used_for_oof": "ridge_tracking",
+      "oof_prediction_adjusted": -0.005500969108364162,
+      "features": {
+        "combine_height": 75.0,
+        "combine_weight": 235.0,
+        "arm_length": 31.75,
+        "hand_size": 10.5,
+        "forty": 4.54,
+        "ten_yd_split": 1.56,
+        "vertical": 35.0,
+        "broad_jump": 126.0,
+        "three_cone": 7.01,
+        "short_shuttle": null,
+        "peak_speed": 10.926666259765625,
+        "a_p95": 6.461097180843353,
+        "t_to_90pct_peak": 2.55
+      }
+    },
+    {
+      "nfl_id": 56056,
+      "display_name": "Trey Palmer",
+      "draft_year": 2023,
+      "n_plays": 395,
+      "actual_outcome_unadjusted": 4.95288610458374,
+      "actual_outcome_adjusted": 0.028684616088867188,
+      "class_mean": 4.924201488494873,
+      "model_used_for_oof": "ridge_tracking",
+      "oof_prediction_adjusted": -0.032238107299092086,
+      "features": {
+        "combine_height": 72.25,
+        "combine_weight": 192.0,
+        "arm_length": 31.875,
+        "hand_size": 9.625,
+        "forty": 4.33,
+        "ten_yd_split": 1.51,
+        "vertical": null,
+        "broad_jump": null,
+        "three_cone": null,
+        "short_shuttle": null,
+        "peak_speed": 11.463333129882812,
+        "a_p95": 6.164495408535003,
+        "t_to_90pct_peak": 2.8
+      }
+    },
+    {
+      "nfl_id": 57173,
+      "display_name": "Adonai Mitchell",
+      "draft_year": 2024,
+      "n_plays": 182,
+      "actual_outcome_unadjusted": 4.145274639129639,
+      "actual_outcome_adjusted": -0.01461648941040039,
+      "class_mean": 4.159891128540039,
+      "model_used_for_oof": "ridge_tracking",
+      "oof_prediction_adjusted": 0.01115234548741012,
+      "features": {
+        "combine_height": 74.25,
+        "combine_weight": 205.0,
+        "arm_length": 32.375,
+        "hand_size": 9.0,
+        "forty": 4.34,
+        "ten_yd_split": 1.52,
+        "vertical": 39.5,
+        "broad_jump": 136.0,
+        "three_cone": null,
+        "short_shuttle": null,
+        "peak_speed": 11.416666984558105,
+        "a_p95": 6.035763835906982,
+        "t_to_90pct_peak": 2.9
+      }
+    },
+    {
+      "nfl_id": 57263,
+      "display_name": "Anthony Gould",
+      "draft_year": 2024,
+      "n_plays": 6,
+      "actual_outcome_unadjusted": 4.556666851043701,
+      "actual_outcome_adjusted": 0.3967757225036621,
+      "class_mean": 4.159891128540039,
+      "model_used_for_oof": "ridge_conventional",
+      "oof_prediction_adjusted": 0.02307264746742361,
+      "features": {
+        "combine_height": 68.375,
+        "combine_weight": 174.0,
+        "arm_length": 29.625,
+        "hand_size": 8.875,
+        "forty": 4.39,
+        "ten_yd_split": 1.49,
+        "vertical": 39.5,
+        "broad_jump": 129.0,
+        "three_cone": null,
+        "short_shuttle": 4.16,
+        "peak_speed": null,
+        "a_p95": null,
+        "t_to_90pct_peak": null
+      }
+    },
+    {
+      "nfl_id": 58284,
+      "display_name": "Jaylin Noel",
+      "draft_year": 2025,
+      "n_plays": 159,
+      "actual_outcome_unadjusted": 4.200629234313965,
+      "actual_outcome_adjusted": 0.012140750885009766,
+      "class_mean": 4.188488483428955,
+      "model_used_for_oof": "ridge_tracking",
+      "oof_prediction_adjusted": 0.031004996069694417,
+      "features": {
+        "combine_height": 70.25,
+        "combine_weight": 194.0,
+        "arm_length": 29.5,
+        "hand_size": 8.75,
+        "forty": 4.39,
+        "ten_yd_split": 1.51,
+        "vertical": 41.5,
+        "broad_jump": 134.0,
+        "three_cone": 6.82,
+        "short_shuttle": 4.17,
+        "peak_speed": 11.283905029296875,
+        "a_p95": 5.635781097412108,
+        "t_to_90pct_peak": 2.75
+      }
+    }
+  ]
+}

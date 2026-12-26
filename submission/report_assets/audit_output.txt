@@ -1,0 +1,8 @@
+Max stored target discrepancy: 0.0
+Mean fold baseline R2: -0.10848999196940452
+           peak_speed                      a_p95                     t_to_90pct_peak                    
+                count       mean       std count      mean       std           count      mean       std
+draft_year                                                                                              
+2023               24  11.085764  0.288324    24  5.905319  0.304505              24  2.731250  0.168634
+2024               24  11.050278  0.259122    24  5.882551  0.563436              24  2.664583  0.330835
+2025               20  11.183738  0.316500    20  5.285427  0.385442              20  2.870000  0.203522

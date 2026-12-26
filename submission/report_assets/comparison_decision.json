@@ -1,0 +1,10 @@
+{
+  "outer_folds": 100,
+  "tau_floor_outer_folds": 0,
+  "tau_floor_full": false,
+  "high_play_threshold": 190.5,
+  "winners": {},
+  "bootstrap_replicates": 5000,
+  "mae_delta_basis": "paired per-player MAE averaged over repeats",
+  "inner_centering": "Each inner training fold computes class means and variance parameters; Phase 1 used outer means for inner tuning."
+}

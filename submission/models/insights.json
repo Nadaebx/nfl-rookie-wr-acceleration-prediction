@@ -1,0 +1,1326 @@
+{
+  "target_histogram": [
+    {
+      "bin_left": -0.6398806571960449,
+      "bin_right": -0.5473337570826212,
+      "count": 1
+    },
+    {
+      "bin_left": -0.5473337570826212,
+      "bin_right": -0.45478685696919763,
+      "count": 1
+    },
+    {
+      "bin_left": -0.45478685696919763,
+      "bin_right": -0.3622399568557739,
+      "count": 2
+    },
+    {
+      "bin_left": -0.3622399568557739,
+      "bin_right": -0.2696930567423503,
+      "count": 0
+    },
+    {
+      "bin_left": -0.2696930567423503,
+      "bin_right": -0.17714615662892663,
+      "count": 4
+    },
+    {
+      "bin_left": -0.17714615662892663,
+      "bin_right": -0.08459925651550293,
+      "count": 15
+    },
+    {
+      "bin_left": -0.08459925651550293,
+      "bin_right": 0.007947643597920662,
+      "count": 15
+    },
+    {
+      "bin_left": 0.007947643597920662,
+      "bin_right": 0.10049454371134436,
+      "count": 17
+    },
+    {
+      "bin_left": 0.10049454371134436,
+      "bin_right": 0.19304144382476807,
+      "count": 10
+    },
+    {
+      "bin_left": 0.19304144382476807,
+      "bin_right": 0.28558834393819166,
+      "count": 7
+    },
+    {
+      "bin_left": 0.28558834393819166,
+      "bin_right": 0.37813524405161525,
+      "count": 2
+    },
+    {
+      "bin_left": 0.37813524405161525,
+      "bin_right": 0.47068214416503906,
+      "count": 2
+    }
+  ],
+  "target_note": "Adjusted target = player mean post-snap acceleration - rookie class mean (yd/s^2).",
+  "cv_results": [
+    {
+      "model": "class_mean_baseline",
+      "n_players": 76,
+      "n_repeats": 20,
+      "MAE_mean": 0.14905463491876922,
+      "MAE_std": 0.027464459647310625,
+      "RMSE_mean": 0.1938099880095092,
+      "RMSE_std": 0.03881613178470698,
+      "R2_mean": -0.10848999196940452,
+      "R2_std": 0.12178000823491505
+    },
+    {
+      "model": "ridge_conventional",
+      "n_players": 76,
+      "n_repeats": 20,
+      "MAE_mean": 0.1535835644139354,
+      "MAE_std": 0.026975253728090183,
+      "RMSE_mean": 0.1969558279317078,
+      "RMSE_std": 0.037651781154113585,
+      "R2_mean": -0.1546393347393886,
+      "R2_std": 0.1843886121801324
+    },
+    {
+      "model": "ridge_tracking",
+      "n_players": 76,
+      "n_repeats": 20,
+      "MAE_mean": 0.15293454571834186,
+      "MAE_std": 0.028366501188436467,
+      "RMSE_mean": 0.19697425914760955,
+      "RMSE_std": 0.03863953569585706,
+      "R2_mean": -0.15266866797753875,
+      "R2_std": 0.17913081625871533
+    }
+  ],
+  "sensitivity_cv_results": [
+    {
+      "model": "ridge_conventional",
+      "n_players": 76,
+      "n_repeats": 20,
+      "MAE_mean": 0.8796757880019654,
+      "MAE_std": 0.21294056583539483,
+      "RMSE_mean": 1.1103167608274043,
+      "RMSE_std": 0.305034227537232,
+      "R2_mean": -0.16461258930819114,
+      "R2_std": 0.22148363285778983
+    },
+    {
+      "model": "ridge_tracking",
+      "n_players": 76,
+      "n_repeats": 20,
+      "MAE_mean": 0.8736182775881182,
+      "MAE_std": 0.21470626368176798,
+      "RMSE_mean": 1.1079247504010241,
+      "RMSE_std": 0.31435547143709885,
+      "R2_mean": -0.15052985396036234,
+      "R2_std": 0.17226736443158142
+    }
+  ],
+  "baseline_model": "class_mean_baseline",
+  "ridge_coefficients": [
+    {
+      "model": "ridge_conventional",
+      "feature": "combine_height",
+      "coef_standardized": -0.0003265362720160221,
+      "coef_original_scale": -0.00014142410172479395
+    },
+    {
+      "model": "ridge_conventional",
+      "feature": "combine_weight",
+      "coef_standardized": -0.0003943460123161149,
+      "coef_original_scale": -2.5153951251843406e-05
+    },
+    {
+      "model": "ridge_conventional",
+      "feature": "arm_length",
+      "coef_standardized": -1.714665587902386e-05,
+      "coef_original_scale": -1.3037693606257865e-05
+    },
+    {
+      "model": "ridge_conventional",
+      "feature": "hand_size",
+      "coef_standardized": -0.0002012468200394549,
+      "coef_original_scale": -0.00039815723954390934
+    },
+    {
+      "model": "ridge_conventional",
+      "feature": "forty",
+      "coef_standardized": -8.925790789992951e-05,
+      "coef_original_scale": -0.0011165245356729867
+    },
+    {
+      "model": "ridge_conventional",
+      "feature": "ten_yd_split",
+      "coef_standardized": 2.23480306957938e-05,
+      "coef_original_scale": 0.0008415701349141378
+    },
+    {
+      "model": "ridge_conventional",
+      "feature": "vertical",
+      "coef_standardized": 9.723966546537925e-05,
+      "coef_original_scale": 3.861292139871507e-05
+    },
+    {
+      "model": "ridge_conventional",
+      "feature": "broad_jump",
+      "coef_standardized": 5.287085673472498e-05,
+      "coef_original_scale": 1.1945770750040966e-05
+    },
+    {
+      "model": "ridge_conventional",
+      "feature": "three_cone",
+      "coef_standardized": 6.089382660003813e-05,
+      "coef_original_scale": 0.0007462347059410825
+    },
+    {
+      "model": "ridge_conventional",
+      "feature": "short_shuttle",
+      "coef_standardized": 0.00015985999413051577,
+      "coef_original_scale": 0.00208641038692643
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "combine_height",
+      "coef_standardized": -0.002775388839852159,
+      "coef_original_scale": -0.0012020314655697745
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "combine_weight",
+      "coef_standardized": -0.0033511751081649202,
+      "coef_original_scale": -0.0002137597254048022
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "arm_length",
+      "coef_standardized": 0.00010915388755912784,
+      "coef_original_scale": 8.299664680789333e-05
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "hand_size",
+      "coef_standardized": -0.0016018357045104628,
+      "coef_original_scale": -0.003169155578138926
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "forty",
+      "coef_standardized": -0.0007653993927747812,
+      "coef_original_scale": -0.009574358415171002
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "ten_yd_split",
+      "coef_standardized": 0.0002181054242217171,
+      "coef_original_scale": 0.008213296902367441
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "vertical",
+      "coef_standardized": 0.0009672577006212628,
+      "coef_original_scale": 0.0003840885855339366
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "broad_jump",
+      "coef_standardized": 0.0005398348704476779,
+      "coef_original_scale": 0.00012197161164991229
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "three_cone",
+      "coef_standardized": 0.0005452715253952754,
+      "coef_original_scale": 0.006682131163869641
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "short_shuttle",
+      "coef_standardized": 0.0013226724081746824,
+      "coef_original_scale": 0.01726283968622931
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "peak_speed",
+      "coef_standardized": 0.0010001273698466426,
+      "coef_original_scale": 0.0036963900250702704
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "a_p95",
+      "coef_standardized": -0.0018419009658030361,
+      "coef_original_scale": -0.003839445477125204
+    },
+    {
+      "model": "ridge_tracking",
+      "feature": "t_to_90pct_peak",
+      "coef_standardized": 0.0025770099620161875,
+      "coef_original_scale": 0.010674006924491048
+    }
+  ],
+  "measurement_percentiles": [
+    {
+      "feature": "combine_height",
+      "n": 76,
+      "mean": 72.46052631578948,
+      "p5": 68.375,
+      "p25": 70.875,
+      "p50": 72.75,
+      "p75": 73.875,
+      "p95": 76.0
+    },
+    {
+      "feature": "combine_weight",
+      "n": 76,
+      "mean": 195.6578947368421,
+      "p5": 167.25,
+      "p25": 186.0,
+      "p50": 196.5,
+      "p75": 206.0,
+      "p95": 215.5
+    },
+    {
+      "feature": "arm_length",
+      "n": 76,
+      "mean": 31.4375,
+      "p5": 29.375,
+      "p25": 30.46875,
+      "p50": 31.4375,
+      "p75": 32.25,
+      "p95": 33.53125
+    },
+    {
+      "feature": "hand_size",
+      "n": 76,
+      "mean": 9.276315789473685,
+      "p5": 8.59375,
+      "p25": 9.0,
+      "p50": 9.125,
+      "p75": 9.625,
+      "p95": 10.03125
+    },
+    {
+      "feature": "forty",
+      "n": 70,
+      "mean": 4.454999999999998,
+      "p5": 4.34,
+      "p25": 4.39,
+      "p50": 4.445,
+      "p75": 4.5075,
+      "p95": 4.61
+    },
+    {
+      "feature": "ten_yd_split",
+      "n": 70,
+      "mean": 1.5312857142857146,
+      "p5": 1.49,
+      "p25": 1.51,
+      "p50": 1.53,
+      "p75": 1.5475,
+      "p95": 1.58
+    },
+    {
+      "feature": "vertical",
+      "n": 67,
+      "mean": 37.44776119402985,
+      "p5": 33.15,
+      "p25": 36.0,
+      "p50": 38.0,
+      "p75": 39.5,
+      "p95": 41.349999999999994
+    },
+    {
+      "feature": "broad_jump",
+      "n": 68,
+      "mean": 126.29411764705883,
+      "p5": 119.0,
+      "p25": 123.0,
+      "p50": 126.0,
+      "p75": 129.0,
+      "p95": 134.0
+    },
+    {
+      "feature": "three_cone",
+      "n": 24,
+      "mean": 6.8691666666666675,
+      "p5": 6.6415,
+      "p25": 6.8025,
+      "p50": 6.865,
+      "p75": 6.965,
+      "p95": 7.1305
+    },
+    {
+      "feature": "short_shuttle",
+      "n": 28,
+      "mean": 4.207857142857143,
+      "p5": 4.023499999999999,
+      "p25": 4.12,
+      "p50": 4.2,
+      "p75": 4.295,
+      "p95": 4.3995
+    },
+    {
+      "feature": "peak_speed",
+      "n": 68,
+      "mean": 11.102055241079892,
+      "p5": 10.659410738945008,
+      "p25": 10.906002044677734,
+      "p50": 11.100000143051147,
+      "p75": 11.307500123977661,
+      "p95": 11.53997552394867
+    },
+    {
+      "feature": "a_p95",
+      "n": 68,
+      "mean": 5.714962043657022,
+      "p5": 4.960176265239715,
+      "p25": 5.337087285518646,
+      "p50": 5.7184010446071625,
+      "p75": 6.048687857389449,
+      "p95": 6.482189779281616
+    },
+    {
+      "feature": "t_to_90pct_peak",
+      "n": 68,
+      "mean": 2.748529411764706,
+      "p5": 2.3674999999999997,
+      "p25": 2.65,
+      "p50": 2.75,
+      "p75": 2.9,
+      "p95": 3.1
+    }
+  ],
+  "oof_actual_vs_predicted": {
+    "ridge_conventional": [
+      {
+        "nfl_id": 55884,
+        "actual_adjusted": -0.4201059341430664,
+        "predicted_adjusted": -0.00851266413731237,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55885,
+        "actual_adjusted": 0.1955738067626953,
+        "predicted_adjusted": -0.06676554843199713,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55887,
+        "actual_adjusted": 0.12731075286865234,
+        "predicted_adjusted": 0.005041124360638559,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55904,
+        "actual_adjusted": 0.1804666519165039,
+        "predicted_adjusted": -0.015771824969196047,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55915,
+        "actual_adjusted": 0.2750372886657715,
+        "predicted_adjusted": 0.015733191903803803,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55920,
+        "actual_adjusted": -0.015484809875488281,
+        "predicted_adjusted": 0.003787986399706575,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55928,
+        "actual_adjusted": 0.21743202209472656,
+        "predicted_adjusted": 0.011134073173277815,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55934,
+        "actual_adjusted": 0.028878211975097656,
+        "predicted_adjusted": 0.00876834341308006,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55938,
+        "actual_adjusted": 0.10997200012207031,
+        "predicted_adjusted": 0.015673072124764605,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55939,
+        "actual_adjusted": -0.1724262237548828,
+        "predicted_adjusted": -0.007316741703430768,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55959,
+        "actual_adjusted": -0.39461183547973633,
+        "predicted_adjusted": 0.004159514906398826,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55965,
+        "actual_adjusted": 0.1673579216003418,
+        "predicted_adjusted": 0.004917942923874195,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55990,
+        "actual_adjusted": -0.08458614349365234,
+        "predicted_adjusted": 0.018825815683994027,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55998,
+        "actual_adjusted": -0.11848735809326172,
+        "predicted_adjusted": 0.025290781045132726,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56042,
+        "actual_adjusted": -0.25829458236694336,
+        "predicted_adjusted": -0.02715864123971442,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56052,
+        "actual_adjusted": 0.0531315803527832,
+        "predicted_adjusted": 0.005077021301135935,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56056,
+        "actual_adjusted": 0.028684616088867188,
+        "predicted_adjusted": -0.02368401391442132,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56060,
+        "actual_adjusted": 0.35103416442871094,
+        "predicted_adjusted": -0.016452502979032443,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56062,
+        "actual_adjusted": -0.6398806571960449,
+        "predicted_adjusted": -0.0024949316882835635,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56070,
+        "actual_adjusted": 0.14177227020263672,
+        "predicted_adjusted": -0.0025905632063958914,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56071,
+        "actual_adjusted": -0.08773088455200195,
+        "predicted_adjusted": 0.008354894416088457,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56075,
+        "actual_adjusted": -0.08805370330810547,
+        "predicted_adjusted": 0.05153997201713094,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56084,
+        "actual_adjusted": 0.0076732635498046875,
+        "predicted_adjusted": 0.006123578164161049,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56109,
+        "actual_adjusted": 0.21431732177734375,
+        "predicted_adjusted": -0.00023706844436221266,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56118,
+        "actual_adjusted": 0.2264542579650879,
+        "predicted_adjusted": 0.003987415019967496,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56220,
+        "actual_adjusted": 0.014229774475097656,
+        "predicted_adjusted": 0.0016539023972104027,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56248,
+        "actual_adjusted": -0.06770992279052734,
+        "predicted_adjusted": 0.002079529429605833,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56471,
+        "actual_adjusted": -0.46262693405151367,
+        "predicted_adjusted": -0.014104300750901666,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56541,
+        "actual_adjusted": 0.47068214416503906,
+        "predicted_adjusted": 0.00021213494813987314,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 57130,
+        "actual_adjusted": 0.013900279998779297,
+        "predicted_adjusted": -0.004236517425216882,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57144,
+        "actual_adjusted": -0.10783243179321289,
+        "predicted_adjusted": -0.0025953536577374174,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57152,
+        "actual_adjusted": -0.07393026351928711,
+        "predicted_adjusted": 0.014263005862627035,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57153,
+        "actual_adjusted": 0.014371871948242188,
+        "predicted_adjusted": -0.005609998729784906,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57154,
+        "actual_adjusted": -0.12874555587768555,
+        "predicted_adjusted": -0.01184625871705568,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57155,
+        "actual_adjusted": -0.04938316345214844,
+        "predicted_adjusted": 0.007615260792479392,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57158,
+        "actual_adjusted": -0.14815187454223633,
+        "predicted_adjusted": -0.0030767927648200537,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57173,
+        "actual_adjusted": -0.01461648941040039,
+        "predicted_adjusted": 0.006124506518385794,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57201,
+        "actual_adjusted": 0.0029048919677734375,
+        "predicted_adjusted": 0.0001477809454390993,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57213,
+        "actual_adjusted": 0.036975860595703125,
+        "predicted_adjusted": 0.007192963854124085,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57221,
+        "actual_adjusted": 0.02789783477783203,
+        "predicted_adjusted": -0.011929290027279115,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57223,
+        "actual_adjusted": 0.08956098556518555,
+        "predicted_adjusted": 0.015022457204898292,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57231,
+        "actual_adjusted": -0.060497283935546875,
+        "predicted_adjusted": -0.003242697159463288,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57234,
+        "actual_adjusted": -0.0605158805847168,
+        "predicted_adjusted": 0.01576626770727153,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57256,
+        "actual_adjusted": -0.1158909797668457,
+        "predicted_adjusted": 0.046690165248610145,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57263,
+        "actual_adjusted": 0.3967757225036621,
+        "predicted_adjusted": 0.02307264746742361,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57277,
+        "actual_adjusted": -0.1159672737121582,
+        "predicted_adjusted": 0.01545408507314345,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57291,
+        "actual_adjusted": 0.04592275619506836,
+        "predicted_adjusted": -0.003209152268854561,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57302,
+        "actual_adjusted": -0.10417652130126953,
+        "predicted_adjusted": 0.00734058685054409,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57304,
+        "actual_adjusted": -0.10532712936401367,
+        "predicted_adjusted": 0.013892625617291154,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57305,
+        "actual_adjusted": 0.08093595504760742,
+        "predicted_adjusted": -0.027988876583390044,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57336,
+        "actual_adjusted": 0.1577916145324707,
+        "predicted_adjusted": -0.002287895137012254,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57355,
+        "actual_adjusted": 0.07666349411010742,
+        "predicted_adjusted": -0.014893555769130587,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57565,
+        "actual_adjusted": -0.04155778884887695,
+        "predicted_adjusted": 0.014177352835242097,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57606,
+        "actual_adjusted": 0.18289804458618164,
+        "predicted_adjusted": -0.0048340983090019276,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 58239,
+        "actual_adjusted": -0.081207275390625,
+        "predicted_adjusted": -0.0029263069206200555,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58244,
+        "actual_adjusted": 0.06498527526855469,
+        "predicted_adjusted": -0.0400070027801071,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58263,
+        "actual_adjusted": -0.1454329490661621,
+        "predicted_adjusted": -0.032368729360472415,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58274,
+        "actual_adjusted": -0.0008096694946289062,
+        "predicted_adjusted": 0.00944393224928873,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58275,
+        "actual_adjusted": 0.1472315788269043,
+        "predicted_adjusted": -0.014247328657594639,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58279,
+        "actual_adjusted": -0.07274198532104492,
+        "predicted_adjusted": -0.008727991708911446,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58284,
+        "actual_adjusted": 0.012140750885009766,
+        "predicted_adjusted": 0.023602837558862336,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58307,
+        "actual_adjusted": -0.05904388427734375,
+        "predicted_adjusted": 0.013472460991626172,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58308,
+        "actual_adjusted": 0.0665440559387207,
+        "predicted_adjusted": 0.013997069315466546,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58313,
+        "actual_adjusted": -0.26027417182922363,
+        "predicted_adjusted": -0.006962023903366527,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58315,
+        "actual_adjusted": 0.2109851837158203,
+        "predicted_adjusted": 0.011372029772881018,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58333,
+        "actual_adjusted": 0.08825874328613281,
+        "predicted_adjusted": 0.015398104947972512,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58338,
+        "actual_adjusted": -0.14156532287597656,
+        "predicted_adjusted": -0.013847993734738917,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58341,
+        "actual_adjusted": -0.23740053176879883,
+        "predicted_adjusted": 0.0015876381093589964,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58343,
+        "actual_adjusted": 0.2936544418334961,
+        "predicted_adjusted": -0.007713427481799066,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58363,
+        "actual_adjusted": -0.13971900939941406,
+        "predicted_adjusted": 0.00974124247485932,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58408,
+        "actual_adjusted": 0.11317825317382812,
+        "predicted_adjusted": 0.01486404315719086,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58413,
+        "actual_adjusted": 0.24172449111938477,
+        "predicted_adjusted": 0.014693850381742979,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58440,
+        "actual_adjusted": 0.15976810455322266,
+        "predicted_adjusted": 0.01066581145818196,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58447,
+        "actual_adjusted": -0.12517595291137695,
+        "predicted_adjusted": 0.0077295841827708465,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58968,
+        "actual_adjusted": 0.06680536270141602,
+        "predicted_adjusted": -0.09405187641539262,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 59278,
+        "actual_adjusted": -0.2019023895263672,
+        "predicted_adjusted": -0.003404563970640502,
+        "draft_year": 2025
+      }
+    ],
+    "ridge_tracking": [
+      {
+        "nfl_id": 55884,
+        "actual_adjusted": -0.4201059341430664,
+        "predicted_adjusted": -0.017392344078153175,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55885,
+        "actual_adjusted": 0.1955738067626953,
+        "predicted_adjusted": -0.11044044532221578,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55887,
+        "actual_adjusted": 0.12731075286865234,
+        "predicted_adjusted": 0.013468098697995128,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55904,
+        "actual_adjusted": 0.1804666519165039,
+        "predicted_adjusted": -0.023923538599312837,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55915,
+        "actual_adjusted": 0.2750372886657715,
+        "predicted_adjusted": 0.021487218931827992,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55920,
+        "actual_adjusted": -0.015484809875488281,
+        "predicted_adjusted": -0.004542342723636591,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55928,
+        "actual_adjusted": 0.21743202209472656,
+        "predicted_adjusted": 0.012563710388673207,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55934,
+        "actual_adjusted": 0.028878211975097656,
+        "predicted_adjusted": 0.007969030713505076,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55938,
+        "actual_adjusted": 0.10997200012207031,
+        "predicted_adjusted": 0.03364715605630399,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55939,
+        "actual_adjusted": -0.1724262237548828,
+        "predicted_adjusted": -0.018849268523669825,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55959,
+        "actual_adjusted": -0.39461183547973633,
+        "predicted_adjusted": 0.0022190433381257383,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55965,
+        "actual_adjusted": 0.1673579216003418,
+        "predicted_adjusted": 0.009117216349646169,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55990,
+        "actual_adjusted": -0.08458614349365234,
+        "predicted_adjusted": 0.027165332266320463,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 55998,
+        "actual_adjusted": -0.11848735809326172,
+        "predicted_adjusted": 0.020522769554625522,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56042,
+        "actual_adjusted": -0.25829458236694336,
+        "predicted_adjusted": -0.057078958162381635,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56052,
+        "actual_adjusted": 0.0531315803527832,
+        "predicted_adjusted": 0.007721211856963135,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56056,
+        "actual_adjusted": 0.028684616088867188,
+        "predicted_adjusted": -0.032238107299092086,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56060,
+        "actual_adjusted": 0.35103416442871094,
+        "predicted_adjusted": -0.028269414819440047,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56062,
+        "actual_adjusted": -0.6398806571960449,
+        "predicted_adjusted": -0.005500969108364162,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56070,
+        "actual_adjusted": 0.14177227020263672,
+        "predicted_adjusted": 0.0053637138400854,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56071,
+        "actual_adjusted": -0.08773088455200195,
+        "predicted_adjusted": 0.010308272758456381,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56075,
+        "actual_adjusted": -0.08805370330810547,
+        "predicted_adjusted": 0.0534175917134377,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56084,
+        "actual_adjusted": 0.0076732635498046875,
+        "predicted_adjusted": 0.004274365695360044,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56109,
+        "actual_adjusted": 0.21431732177734375,
+        "predicted_adjusted": 0.0035562149330092712,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56118,
+        "actual_adjusted": 0.2264542579650879,
+        "predicted_adjusted": 0.0018724437510993137,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56220,
+        "actual_adjusted": 0.014229774475097656,
+        "predicted_adjusted": -0.0074877504228046095,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56248,
+        "actual_adjusted": -0.06770992279052734,
+        "predicted_adjusted": 0.0007732177994105588,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56471,
+        "actual_adjusted": -0.46262693405151367,
+        "predicted_adjusted": -0.034972739931530786,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 56541,
+        "actual_adjusted": 0.47068214416503906,
+        "predicted_adjusted": 0.0005581294855421125,
+        "draft_year": 2023
+      },
+      {
+        "nfl_id": 57130,
+        "actual_adjusted": 0.013900279998779297,
+        "predicted_adjusted": -0.02240556150003705,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57144,
+        "actual_adjusted": -0.10783243179321289,
+        "predicted_adjusted": -0.026717997041021478,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57152,
+        "actual_adjusted": -0.07393026351928711,
+        "predicted_adjusted": 0.007095453501165338,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57153,
+        "actual_adjusted": 0.014371871948242188,
+        "predicted_adjusted": 0.0035327266410736954,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57154,
+        "actual_adjusted": -0.12874555587768555,
+        "predicted_adjusted": -0.004887191588771663,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57155,
+        "actual_adjusted": -0.04938316345214844,
+        "predicted_adjusted": 0.0016414237346981224,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57158,
+        "actual_adjusted": -0.14815187454223633,
+        "predicted_adjusted": -0.0011472657402565752,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57173,
+        "actual_adjusted": -0.01461648941040039,
+        "predicted_adjusted": 0.01115234548741012,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57201,
+        "actual_adjusted": 0.0029048919677734375,
+        "predicted_adjusted": -0.0032877089592780228,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57213,
+        "actual_adjusted": 0.036975860595703125,
+        "predicted_adjusted": 0.0012489435655685505,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57221,
+        "actual_adjusted": 0.02789783477783203,
+        "predicted_adjusted": 0.00014420935940428708,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57223,
+        "actual_adjusted": 0.08956098556518555,
+        "predicted_adjusted": 0.029773659255319745,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57231,
+        "actual_adjusted": -0.060497283935546875,
+        "predicted_adjusted": -0.010734787256539837,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57234,
+        "actual_adjusted": -0.0605158805847168,
+        "predicted_adjusted": 0.02383933921521969,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57256,
+        "actual_adjusted": -0.1158909797668457,
+        "predicted_adjusted": 0.016919430907929585,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57263,
+        "actual_adjusted": 0.3967757225036621,
+        "predicted_adjusted": -0.016894040382273635,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57277,
+        "actual_adjusted": -0.1159672737121582,
+        "predicted_adjusted": 0.013718259068730856,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57291,
+        "actual_adjusted": 0.04592275619506836,
+        "predicted_adjusted": 0.0007799983899216899,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57302,
+        "actual_adjusted": -0.10417652130126953,
+        "predicted_adjusted": 0.01433575823270077,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57304,
+        "actual_adjusted": -0.10532712936401367,
+        "predicted_adjusted": 0.014792452251945956,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57305,
+        "actual_adjusted": 0.08093595504760742,
+        "predicted_adjusted": -0.026968841569215085,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57336,
+        "actual_adjusted": 0.1577916145324707,
+        "predicted_adjusted": 0.004810408659467325,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57355,
+        "actual_adjusted": 0.07666349411010742,
+        "predicted_adjusted": -0.02561820613291461,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57565,
+        "actual_adjusted": -0.04155778884887695,
+        "predicted_adjusted": -9.12466365097871e-05,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 57606,
+        "actual_adjusted": 0.18289804458618164,
+        "predicted_adjusted": -0.0013929566747317966,
+        "draft_year": 2024
+      },
+      {
+        "nfl_id": 58239,
+        "actual_adjusted": -0.081207275390625,
+        "predicted_adjusted": -0.0026699905971087888,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58244,
+        "actual_adjusted": 0.06498527526855469,
+        "predicted_adjusted": -0.02323716799409118,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58263,
+        "actual_adjusted": -0.1454329490661621,
+        "predicted_adjusted": -0.030845276243548832,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58274,
+        "actual_adjusted": -0.0008096694946289062,
+        "predicted_adjusted": 0.014446268965182765,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58275,
+        "actual_adjusted": 0.1472315788269043,
+        "predicted_adjusted": -0.0029887181942708134,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58279,
+        "actual_adjusted": -0.07274198532104492,
+        "predicted_adjusted": -0.0038741938813984882,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58284,
+        "actual_adjusted": 0.012140750885009766,
+        "predicted_adjusted": 0.031004996069694417,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58307,
+        "actual_adjusted": -0.05904388427734375,
+        "predicted_adjusted": 0.03869087957134663,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58308,
+        "actual_adjusted": 0.0665440559387207,
+        "predicted_adjusted": 0.015599342967160871,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58313,
+        "actual_adjusted": -0.26027417182922363,
+        "predicted_adjusted": -0.0013080800462354125,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58315,
+        "actual_adjusted": 0.2109851837158203,
+        "predicted_adjusted": 0.015582440167207928,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58333,
+        "actual_adjusted": 0.08825874328613281,
+        "predicted_adjusted": 0.03110385907987968,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58338,
+        "actual_adjusted": -0.14156532287597656,
+        "predicted_adjusted": -0.010520933491838769,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58341,
+        "actual_adjusted": -0.23740053176879883,
+        "predicted_adjusted": 0.00273756160125199,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58343,
+        "actual_adjusted": 0.2936544418334961,
+        "predicted_adjusted": 0.012116227811052854,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58363,
+        "actual_adjusted": -0.13971900939941406,
+        "predicted_adjusted": 0.017723255265759404,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58408,
+        "actual_adjusted": 0.11317825317382812,
+        "predicted_adjusted": 0.014665067948061133,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58413,
+        "actual_adjusted": 0.24172449111938477,
+        "predicted_adjusted": 0.028450033464265757,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58440,
+        "actual_adjusted": 0.15976810455322266,
+        "predicted_adjusted": 0.017492568290327602,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58447,
+        "actual_adjusted": -0.12517595291137695,
+        "predicted_adjusted": 0.0055438241931205865,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 58968,
+        "actual_adjusted": 0.06680536270141602,
+        "predicted_adjusted": -0.13706418317398175,
+        "draft_year": 2025
+      },
+      {
+        "nfl_id": 59278,
+        "actual_adjusted": -0.2019023895263672,
+        "predicted_adjusted": 0.014398759952220109,
+        "draft_year": 2025
+      }
+    ]
+  },
+  "n_players": 76,
+  "class_means": {
+    "2023": 4.924201488494873,
+    "2024": 4.159891128540039,
+    "2025": 4.188488483428955
+  },
+  "class_stds": {
+    "2023": 0.25428223609924316,
+    "2024": 0.12196953594684601,
+    "2025": 0.15839415788650513
+  }
+}

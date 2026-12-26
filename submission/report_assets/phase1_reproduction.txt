@@ -1,0 +1,51 @@
+
+=== Load eligible players ===
+  eligible players: 76
+  with both feature blocks: 68
+  complete all 13 features: 18
+  draft years: [np.int64(2023), np.int64(2024), np.int64(2025)]
+
+=== Cross-validation design ===
+  outer: 5-fold repeated 20 times, seed 42
+  inner: 5-fold CV on each training fold, alpha grid [0.01, 0.1, 1.0, 10.0, 100.0, 1000.0, 10000.0]
+  target: player mean - training rookie class mean (yd/s^2)
+  baseline: training mean of the player's rookie class
+  preprocessing fitted inside each training fold only.
+
+=== Cross-validation results (adjusted target, training class means only) ===
+              model  n_players  n_repeats  MAE_mean  MAE_std  RMSE_mean  RMSE_std  R2_mean  R2_std
+class_mean_baseline         76         20    0.1491   0.0275     0.1938    0.0388  -0.1085  0.1218
+ ridge_conventional         76         20    0.1536   0.0270     0.1970    0.0377  -0.1546  0.1844
+     ridge_tracking         76         20    0.1529   0.0284     0.1970    0.0386  -0.1527  0.1791
+
+=== Comparison vs class-mean baseline ===
+  ridge_conventional: MAE 0.1536 vs baseline 0.1491 (does not beat baseline)
+  ridge_tracking: MAE 0.1529 vs baseline 0.1491 (does not beat baseline)
+
+=== Sensitivity check: target divided by training class std ===
+             model  n_players  n_repeats  MAE_mean  MAE_std  RMSE_mean  RMSE_std  R2_mean  R2_std
+ridge_conventional         76         20    0.8797   0.2129     1.1103    0.3050  -0.1646  0.2215
+    ridge_tracking         76         20    0.8736   0.2147     1.1079    0.3144  -0.1505  0.1723
+
+=== Final pipelines on all eligible players ===
+  max |stored target - recomputed adjusted target|: 0.000000
+  chosen alpha (median of outer-fold choices): {'ridge_conventional': 10000.0, 'ridge_tracking': 1000.0}
+  saved /workspace/scratch/40bd9db1a539/work/submission/report_assets/phase1_reproduction/model_conventional.joblib (2.5 KB)
+  saved /workspace/scratch/40bd9db1a539/work/submission/report_assets/phase1_reproduction/model_tracking.joblib (2.8 KB)
+
+=== Out-of-fold predictions for sample prospects ===
+  selected 5 samples across classes [2023, 2024, 2025]
+  wrote /workspace/scratch/40bd9db1a539/work/submission/report_assets/phase1_reproduction/sample_prospects.json with 5 samples
+  Elijah Higgins (56062, class 2023): actual_adj -0.6399, OOF ridge_tracking -0.0055
+  Trey Palmer (56056, class 2023): actual_adj 0.0287, OOF ridge_tracking -0.0322
+  Adonai Mitchell (57173, class 2024): actual_adj -0.0146, OOF ridge_tracking 0.0112
+  Anthony Gould (57263, class 2024): actual_adj 0.3968, OOF ridge_conventional 0.0231
+  Jaylin Noel (58284, class 2025): actual_adj 0.0121, OOF ridge_tracking 0.0310
+
+=== Insights ===
+  wrote /workspace/scratch/40bd9db1a539/work/submission/report_assets/phase1_reproduction/insights.json
+
+=== Metadata ===
+  wrote /workspace/scratch/40bd9db1a539/work/submission/report_assets/phase1_reproduction/metadata.json
+  training time: 51.44 s
+  CPU: x86_64 (9 cores); GPU: None (CPU only); RAM: 10.45 GB

@@ -1,0 +1,2 @@
+usage: make_zip.py [-h] name
+make_zip.py: error: Missing required submission items: report.pdf, slides.pdf
